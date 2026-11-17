@@ -19,6 +19,10 @@ vi.mock('../../shared.ts', () => ({
     grade: { isCorrect: (a: string, list: string[]) => list.includes(a), ratingFor: () => 3, hintText: () => '' },
     recordReview: async (c: unknown) => ({ card: c }),
     settings: { current, update },
+    collection: Object.assign(new EventTarget(), {
+      notebooks: () => [{ id: 'default', name: '預設', createdAt: '' }],
+      notebooksOf: () => ['default'],
+    }),
     loadMeta: () => new Promise(() => {}),
   }),
 }));

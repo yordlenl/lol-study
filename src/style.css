@@ -461,6 +461,86 @@ button:disabled {
   white-space: pre-line;
 }
 
+.card-row {
+  flex-wrap: wrap;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.card-notebooks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.notebook-tag {
+  padding: 1px 8px;
+  color: #c8aa6e;
+  font-size: 13px;
+  border: 1px solid #785a28;
+}
+
+.notebook-edit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  width: 100%;
+  padding: 10px 14px;
+  background: var(--bg);
+}
+
+.notebook-edit .hint {
+  width: 100%;
+  margin: 0;
+}
+
+.notebook-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  color: var(--text-strong);
+}
+
+.notebook-check input {
+  width: 20px;
+  height: 20px;
+  accent-color: #c8aa6e;
+}
+
+/* 生詞本的筆記本選單 */
+.notebook-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: -4px 0 16px;
+}
+
+.notebook-tabs {
+  margin: 0;
+}
+
+.notebook-tabs .count {
+  margin-left: 4px;
+  color: #a09b8c;
+  font-size: 13px;
+}
+
+.notebook-tabs .add-notebook {
+  color: #c8aa6e;
+}
+
+.notebook-actions {
+  display: flex;
+  gap: 8px;
+}
+
 .card-meta {
   display: flex;
   flex-wrap: wrap;
