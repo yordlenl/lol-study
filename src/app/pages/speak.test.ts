@@ -4,7 +4,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { Settings } from '../../lol-shared-types.ts';
 import { word } from '../../review/fixtures.ts';
 
-const current: Settings = { rows: { en: true, zh_TW: true, zh_CN: true }, dailyNew: 20, speech: { accent: 'en-US', rate: 'normal' } };
+const current: Settings = { rows: { en: true, zh_TW: true, zh_CN: true, ko: true }, dailyNew: 20, speech: { accent: 'en-US', rate: 'normal' } };
 const update = vi.fn(async (patch: Partial<Settings>) => void Object.assign(current, patch));
 const card = word('minion');
 
